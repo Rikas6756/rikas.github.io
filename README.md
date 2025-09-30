@@ -10,7 +10,7 @@
 ##  About Me  
 I am a **Network & Security Engineer** with a strong passion for **cybersecurity** and advanced networking.  
 - 🏆 CCNA & CCNP certified | currently pursuing **CCIE**  
-- 🔧 Experienced in **VoIP **, **Linux systems**, and **network troubleshooting**  
+- 🔧 Experienced in VoIP, **Linux systems**, and **network troubleshooting**  
 - 📡 Skilled in **Cisco & Fortinet technologies**  
 - 👨‍🏫 Lecturer delivering **CCNA/CCNP training** to future network professionals  
 - 🌱 Constantly learning & exploring **AI integration with networking and security**
